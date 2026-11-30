@@ -1,0 +1,4 @@
+Room Number: 101
+Room Type: Deluxe
+Availability: Available
+Price: 2500
